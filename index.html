@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portifólio</title>
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+
+    <nav class="navegaçao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabeçalho">
+
+        <img src="./img/eu.png.jpeg" alt="Foto de João Pedro" class="perfil">
+        <h1>João Pedro</h1>
+        <p class="subtitulo">Desenvolvedor front-end</p>
+
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Sou um desenvolvedor front-end. Tenho conhecimentos em HTML, CSS, JAVASCRIPT,
+                REACT, NODE.JS, TYPESCRIPT, PYTHON... Combino código limpo com design moderno para desenvolver sites que
+                não só funcionam perfeitamente, mas também impressionam visualmente.</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="./img/calculadora.png.png" alt="projeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Calculadora Web</h3>
+                    <p class="paragrafo-projetos">Site interativo desenvolvido para realizar cálculos básicos com
+                        precisão,
+                        contando com layout moderno, animações suaves e total responsividade.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/mario.png.png" alt="projeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Game Super Mario</h3>
+                    <p class="paragrafo-projetos">Projeto web inspirado no clássico Super Mario, desenvolvido com foco
+                        em
+                        interatividade, animações e layout responsivo para diferentes dispositivos.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/login.png.png" alt="projeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Tela de Login</h3>
+                    <p class="paragrafo-projetos">Página web com formulário de login funcional, layout moderno e
+                        experiência
+                        intuitiva para autenticação de usuários.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form">
+                <textarea placeholder="Digite sua Mensagem" class="campo-form" id="mensagem" rows="6"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar via WhatsApp</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
